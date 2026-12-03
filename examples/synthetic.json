@@ -1,0 +1,60 @@
+{
+  "kind": "synthetic-scripted",
+  "cases": [
+    {
+      "id": "S1",
+      "question": "示例装置的静置等待是几分钟？",
+      "arms": {
+        "direct": {
+          "text": "启动后，装置须完成规定的静置等待，再读取样本。",
+          "answer": null,
+          "evidence": null,
+          "semantic_ok": false
+        },
+        "targeted": {
+          "text": "启动后，装置须静置 12 分钟，再读取样本。",
+          "answer": "12 分钟",
+          "evidence": "静置 12 分钟",
+          "semantic_ok": true
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "question": "记录的单位是什么？",
+      "arms": {
+        "direct": {
+          "text": "输出统一记录为毫升。",
+          "answer": "毫升",
+          "evidence": "记录为毫升",
+          "semantic_ok": true
+        },
+        "targeted": {
+          "text": "体积的记录单位为毫升。",
+          "answer": "毫升",
+          "evidence": "单位为毫升",
+          "semantic_ok": true
+        }
+      }
+    },
+    {
+      "id": "S3",
+      "question": "校准用的标准样本编号是什么？",
+      "arms": {
+        "direct": {
+          "text": "开始测试前须校准装置。",
+          "answer": null,
+          "evidence": null,
+          "semantic_ok": false
+        },
+        "targeted": {
+          "text": "测试前先校准装置。",
+          "answer": null,
+          "evidence": null,
+          "semantic_ok": false
+        }
+      }
+    }
+  ]
+}
+
